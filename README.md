@@ -1,6 +1,6 @@
 # Food Order Cart
 
-The ordering logic behind a small food app, with a console front end. Pick dishes
+The ordering logic behind a small food app, with a Swing desktop front end. Pick dishes
 from a fixed menu, then check out to see the subtotal, tax and total.
 
 - Prices use `BigDecimal`; tax is rounded half-up to the cent.
@@ -21,7 +21,7 @@ java -cp out Main
 ## Files
 
 - `src/Cart.java`: cart rules and totals.
-- `src/Main.java`: the menu and the console loop.
+- `src/Main.java`: the Swing window and menu.
 
 ## License
 
